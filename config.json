@@ -1,0 +1,23 @@
+{
+    "cameras": [
+        {
+            "name": "Camera1",
+            "source": "0",
+            "type": "usb"
+        }
+    ],
+    "motion_detection": {
+        "threshold": 25,
+        "min_area": 500,
+        "sensitivity": "medium"
+    },
+    "recording": {
+        "fps": 20,
+        "codec": "mp4v",
+        "quality": "medium"
+    },
+    "storage": {
+        "max_days": 30,
+        "auto_cleanup": true
+    }
+}
